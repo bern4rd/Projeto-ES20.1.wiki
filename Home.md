@@ -1,2 +1,6 @@
 # Bem vindo ao Wiki do nosso projeto.
 _Aqui vocês terão acesso a alguns dos documentos necessários para o desenvolvimento do projeto._
+
+***
+
+> [Histórias de Usuário](https://github.com/bern4rd/Projeto-ES20.1/wiki/Hist%C3%B3rias-de-usu%C3%A1rios)
