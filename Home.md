@@ -1,5 +1,5 @@
 # Bem vindo ao Wiki do nosso projeto.
-_Aqui vocês terão acesso a alguns dos documentos necessários para o desenvolvimento do projeto._
+:page_with_curl: _Aqui vocês terão acesso a alguns dos documentos necessários para o desenvolvimento do projeto._
 
 ***
 
