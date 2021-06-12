@@ -1,0 +1,1 @@
+Para acessa o documento de requisitos do cliente, acesso o link: [CLIQUE AQUI](https://docs.google.com/document/d/1rvo4kKdyoVRb-CziTl5hw1-yUW1WKomsoBek0IHO5iE/edit?usp=sharing)
