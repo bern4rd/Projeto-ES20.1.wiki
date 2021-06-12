@@ -10,7 +10,7 @@
 [[UC003] Lembrar de pagar fatura](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.y8lmtjtatxla)<br>	
 [[UC004] Adicionar compras](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.mgt6hs877ojz)<br>
 [[UC005] Visualizar gráfico](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.ktuw5a45oeqj)<br>
-[[UC006] Relatórios](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.67vwo19p4hob)	
+[[UC006] Relatórios](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.67vwo19p4hob)<br>	
 [[UC007] Relatório Mensal](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.3tvs2be38ovd)<br>	
 [[UC008] Relatório Total](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.3kj1ui1fyhgd)<br>
 [[UC009] Pesquisar compras](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit#heading=h.ujfn7xuhbxl3)<br>
