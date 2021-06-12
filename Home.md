@@ -5,6 +5,6 @@
 
 >:pencil: [Histórias de Usuário](https://github.com/bern4rd/Projeto-ES20.1/wiki/Hist%C3%B3rias-de-usu%C3%A1rios)
 
->:pencil: [Requisitos do Produto](https://github.com/bern4rd/Projeto-ES20.1/wiki/Requisitos-do-Produto)
+>:pencil: [Requisitos do Cliente](https://github.com/bern4rd/Projeto-ES20.1/wiki/Requisitos-do-Cliente)
 
->:pencil: [Requisitos do Cliente](https://docs.google.com/document/d/1rvo4kKdyoVRb-CziTl5hw1-yUW1WKomsoBek0IHO5iE/edit?usp=sharing)
+>:pencil: [Requisitos do Produto](https://github.com/bern4rd/Projeto-ES20.1/wiki/Requisitos-do-Produto)
