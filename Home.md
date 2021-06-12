@@ -4,3 +4,4 @@
 ***
 
 >:pencil: [Histórias de Usuário](https://github.com/bern4rd/Projeto-ES20.1/wiki/Hist%C3%B3rias-de-usu%C3%A1rios)
+>:pencil: [Documento Requisitos do Produto](https://docs.google.com/document/d/1y-RI834XUzKBIJbyaVaL-Zq_tD3c6CmdiEOy2m5w27k/edit?usp=sharing)
